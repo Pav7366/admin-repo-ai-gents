@@ -1,0 +1,16 @@
+{
+    "name": "Janardhan Patel",
+    "policyNumber": "POL-99123456",
+    "email": "janarp.tel@example.com",
+    "vehicle": {
+        "make": "Honda",
+        "model": "City",
+        "year": 2022,
+        "licensePlate": "MH-12-FK-9779"
+    },
+    "address": {
+        "street": "baner",
+        "city": "Pune",
+        "zip": "411045"
+    }
+}
