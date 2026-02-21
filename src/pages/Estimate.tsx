@@ -27,9 +27,11 @@ const Estimate: React.FC = () => {
 
   // 2. Convert S3 keys to fully qualified URLs
   // IMPORTANT: Replace "your-bucket-name" with your actual AWS S3 bucket name
-  const bucketName = "damage-assessment-67";
-  const imageUrls = s3Keys.map(key => `https://${bucketName}.s3.amazonaws.com/${key}`);
-
+  const bucketName = "damage-assessment-bucket67";
+  const region = "ap-south-1";
+  const imageUrls = s3Keys.map(key =>
+    `https://${bucketName}.s3.${region}.amazonaws.com/${encodeURI(key)}`
+  );
   const handleAcceptAndSubmit = () => {
     const payload = {
       user: mockUser,
